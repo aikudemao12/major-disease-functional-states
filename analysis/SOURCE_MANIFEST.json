@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "scope": "Core preparation, statistical analysis, numerical exports and reported additional checks",
+  "source_versions": {
+    "core": "2026-11-23 ELSA outcome-source-window revision",
+    "additional": "2026-11-24 fixed-weight bounds and measured-BMI-window analysis",
+    "HRS_prior_ADL": "2026-11-23 preceding-ADL-limited missing-state analysis"
+  },
+  "participant_level_data_included": false
+}

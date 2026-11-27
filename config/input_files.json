@@ -1,0 +1,6 @@
+{
+  "RAND": "randhrs1992_2020v2.csv",
+  "HRS_GW": "h_hrs_d.csv",
+  "ELSA": "h_elsa_g3.csv",
+  "SHARE": "h_share_f2.csv"
+}
