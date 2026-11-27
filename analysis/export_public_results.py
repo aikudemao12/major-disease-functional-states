@@ -18,7 +18,7 @@ def main():
     if not manifest_path.exists():
         manifest_path = ROOT / "archive_sources" / "SOURCE_MANIFEST.json"
     public["portable_source_manifest"] = json.loads(manifest_path.read_text())
-    # Initial handoff correction counts are local execution history, not study results.
+    # Exclude cache-preparation counters from the exported study summary.
     for item in public.get("cache_preparation_audit", {}).values():
         item.pop("marital_rows_corrected", None)
         item["married_partnered_categories"] = [1, 2, 3]

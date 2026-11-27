@@ -607,7 +607,7 @@ def build_cohort(cohort: str) -> tuple[pd.DataFrame, dict]:
             .to_numpy()
         )
 
-        # New geriatric & clinical confounders at pre1
+        # Geriatric and clinical confounders at pre1
         pre_mobil = snum(df.loc[ix], mobil_cols.get(pre1)).to_numpy()
         pre_shlt = (
             snum(df.loc[ix], shlt_cols.get(pre1))

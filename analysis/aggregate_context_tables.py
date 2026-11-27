@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic aggregate tables accompanying the new point/boot outputs."""
+"""Create aggregate summaries of covariates, eligibility and source availability."""
 
 from pathlib import Path
 import json
